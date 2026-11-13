@@ -1,11 +1,5 @@
-<p align="left">
-  <img
-    src="https://github.com/user-attachments/assets/e7f23cae-63df-40cf-80d9-407206c33b34"
-    alt="AfroDidatica"
-    width="120"
-    height="120"
-  />
-</p>
+
+<img width="120" height="120" alt="afrodidatica_icone_app_120x120" src="https://github.com/user-attachments/assets/fc7e8677-e50c-4da7-baee-0d9307d62fde" />
 
 ### AfroDidática
 
